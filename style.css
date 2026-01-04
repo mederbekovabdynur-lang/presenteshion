@@ -1,0 +1,114 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.container{
+    margin: 0 auto;
+}
+
+#Kakuin{
+    background: white;
+    box-shadow: 0px 5px 0px 0px rgba(158, 158, 158, 0.411)
+}
+
+.Frenki{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.Saito{
+    font-size: 100px;
+    color: grey;
+}
+
+.Joske{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.Pedro{
+    border: 0;
+    box-shadow: 2px 2px 2px 2px rgba(128, 128, 128, 0.219);
+    width: 70px;
+    height: 30px;
+    margin-top: 40px;
+    cursor: pointer;
+}
+
+.Ali{
+    width: 300px;
+    height: 400px;
+     background-color: rgba(255, 255, 255, 0);
+     box-shadow: 3px 3px 3px 3px rgba(128, 128, 128, 0.329);
+     text-align: center;
+     
+}
+.Aboba:hover{
+    width: 300px;
+    height: 400px;
+     background-color: rgba(219, 219, 219, 0.192);
+     box-shadow: 3px 3px 3px 3px rgba(128, 128, 128, 0.329);
+     text-align: center;
+}
+
+.Jorno{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 200px;
+}
+
+.Joske{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 200px;
+}
+
+.Chidori{
+    color: black;
+    font-size: 30px;
+    margin-left: 80px;
+    margin-top: 100px;
+}
+
+.Saitama{
+    margin-left: 120px;
+    margin-top: 20px;
+}
+
+.Alinur{
+    margin-left: 120px;
+    margin-top: 10px;
+}
+
+.Sans{
+    font-size: 30px;
+    margin-left: 80px;
+    margin-top: 50px;
+}
+
+.King{
+    display: flex;
+    justify-content: flex-start;
+    font-size: 20px;
+    margin-left: 120px;
+    margin-top: 20px;
+}
+
+.Erlan{
+    display: flex;
+    justify-content: flex-start;
+    font-size: 20px;
+    margin-left: 120px;
+    margin-top: 20px;
+}
+
+.Nurel{
+    display: flex;
+    justify-content: flex-start;
+    font-size: 20px;
+    margin-left: 120px;
+    margin-top: 20px;
+}
